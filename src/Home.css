@@ -1,0 +1,80 @@
+/* ===== HAWK HEADER (CORRECT MATCHING CSS) ===== */
+.hawk-header {
+  width: 100%;
+  background: #f4f4f4;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.hawk-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 18px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ===== LOGO ===== */
+.hawk-logo {
+  display: flex;
+  align-items: center;
+}
+
+.hawk-logo img {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* ===== NAVIGATION ===== */
+.hawk-nav {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-left: auto;
+}
+
+.hawk-nav a {
+  text-decoration: none;
+  color: #111;
+  font-size: 20px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.hawk-nav a:hover {
+  color: #e60023;
+}
+
+/* ===== SOCIAL ICONS ===== */
+.hawk-social {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: 30px;
+}
+
+.social-box {
+  width: 48px;
+  height: 48px;
+  border: 2px solid #000;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+  background: transparent;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.social-box:hover {
+  background: #000;
+  color: #fff;
+}
+
+.x-icon {
+  font-size: 18px;
+  font-weight: 600;
+}
